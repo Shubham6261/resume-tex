@@ -1,0 +1,193 @@
+%-------------------------
+% Resume in Latex
+% Author : Shubham (Migrated from pdf format referring to sachinres.tex)
+% Based on ATS-friendly template - High ATS Score Optimization
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+\fi
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{svg.path}
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+%----------FONT OPTIONS----------
+\usepackage[default]{sourcesanspro}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure generated pdf is machine readable/ATS parsable
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      \textit{\large#3} & \textit{\small #4} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+{\Huge \scshape Shubham} \\ \vspace{6pt}
+
+\small 
++91 8901232040 \,|\, 
+\href{mailto:shubham6261.off@gmail.com}{shubham6261.off@gmail.com} \,|\, 
+Bengaluru, Karnataka, India \,|\, 
+\href{https://linkedin.com}{LinkedIn} \,|\, 
+\href{https://leetcode.com}{LeetCode}
+\end{center}
+
+\vspace{-2pt}
+
+%----------SUMMARY----------
+\section{SUMMARY}
+Software Engineer with 3+ years of experience specializing in designing and developing scalable, high-performance APIs and microservices using C\#/.NET within MVC architecture. Skilled in building distributed, event-driven systems with Apache Kafka, and experienced in working with large-scale SQL Server and MongoDB databases. Experienced in delivering end-to-end software solutions, with emphasis on backend service excellence, high-performance architecture, maintainable codebases, and secure, enterprise-grade systems.
+
+%-----------TECHNICAL SKILLS-----------
+\section{TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{\normalsize{Programming Languages:}}{ 
+     \normalsize{C\#/.NET, Python, JavaScript, TypeScript, SQL}} \\
+     \textbf{\normalsize{Backend \& Architecture:}}{ 
+     \normalsize{RESTful APIs, Microservices, MVC, Event-Driven Architecture, Distributed Systems, Kafka, Redis}} \\
+     \textbf{\normalsize{Databases \& Storage:}}{ 
+     \normalsize{Relational Databases (SQL Server), NoSQL (MongoDB), Caching Strategies}} \\
+     \textbf{\normalsize{Cloud, Security \& Tools:}}{ 
+     \normalsize{AWS, GCP, Docker, Declarative Device Management (DDM), Certificate Authority (CA/CBA), Git, GitLab CI/CD, Jira, Grafana, Loki}}
+    }}
+ \end{itemize}
+
+%------WORK EXPERIENCE-------
+\section{WORK EXPERIENCE}
+    \resumeSubHeadingListStart
+        \resumeSubheading{\href{https://www.42gears.com/}{42Gears Mobility Systems Pvt Ltd}}{July 2022 -- Present}{Software Development Engineer}{Bengaluru, Karnataka, India}
+        \vspace{2pt}
+            \resumeItemListStart
+                \resumeItem{\normalsize{Engineered core backend infrastructure for \textbf{SureMDM} enterprise device management platform, empowering IT teams to secure, monitor, and remotely manage business devices from a central web console.}}
+                \resumeItem{\normalsize{Architected and maintained scalable backend microservices using \textbf{C\#/.NET} within MVC architecture, supporting \textbf{over 50 microservices} managing \textbf{100,000+ enterprise devices}.}}
+                \resumeItem{\normalsize{Designed and optimized \textbf{dozens of RESTful APIs} and used \textbf{Kafka} for asynchronous, event-driven messaging to process high-volume data streams efficiently between microservices.}}
+                \resumeItem{\normalsize{Worked extensively with \textbf{over 100 SQL tables and 50+ MongoDB collections} for data storage, retrieval, and schema manipulation.}}
+                \resumeItem{\normalsize{Migrated legacy frontend \textbf{JavaScript} code to \textbf{TypeScript/Angular}, enhancing code maintainability, and improving UI responsiveness \textbf{by 40\%}.}}
+                \resumeItem{\normalsize{Implemented \textbf{Redis caching}, reducing CPU usage \textbf{by 60\%} and optimizing response time by minimizing redundant database queries.}}
+                \resumeItem{\normalsize{Contributed to developing an AI-powered customer support chatbot using \textbf{ChatGPT APIs}, integrating backend services for contextual assistance and product adoption.}}
+                \resumeItem{\normalsize{Developed and maintained the \textbf{SureMDM AppStore} for iOS and macOS, enabling remote deployment and lifecycle management of VPP, DMG, PKG, and App Store apps.}}
+                \resumeItem{\normalsize{Integrated \textbf{Declarative Device Management (DDM)} for improved responsiveness and control, implementing robust error handling with detailed logging across enrolled Apple devices.}}
+                \resumeItem{\normalsize{Designed and implemented a cross-platform Certificate Authority - \textbf{SureMDM CA} using BouncyCastle to generate and manage Root, Intermediate, and Client certificates for secure \textbf{Certificate-Based Authentication (CBA)}. Integrated with Microsoft Entra ID for enterprise-level control over certificate attributes, automated renewal, and wildcard configurations, ensuring secure key management across Android, iOS, and macOS.}}
+                \resumeItem{\normalsize{Delivered \textbf{30+ MDM features}, including remote control, policy enforcement, location tracking, profile deployment, and device compliance tracking, contributing to a \textbf{15\% increase} in customer satisfaction.}}
+                \resumeItem{\normalsize{Spearheaded backend process debugging, log analysis, and system troubleshooting to ensure maximum uptime and operational reliability.}}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Vellore Institute of Technology (VIT)}{July 2018 -- June 2022}
+      {Bachelor of Technology -- Computer Science [CGPA: \textbf{8.75}]}{Tamil Nadu, India}
+    \resumeSubheading
+      {RED Sr Sec School}{May 2015 -- May 2017}
+      {Intermediate Education -- Science [Percentage: \textbf{85.60\%}]}{Haryana, India}
+  \resumeSubHeadingListEnd
+
+\end{document}
