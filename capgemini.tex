@@ -1,0 +1,192 @@
+%-------------------------
+% Resume in Latex
+% Target Company: Capgemini
+% Role: Dotnet Backend Developer (4-7 Years Experience)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+\fi
+
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\usetikzlibrary{svg.path}
+
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{cvgreen}{HTML}{3BD80D}
+\definecolor{taggreen}{HTML}{00E278}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\colorlet{name}{black}
+\colorlet{tagline}{darkcolor}
+\colorlet{heading}{darkcolor}
+\colorlet{headingrule}{cvblue}
+\colorlet{accent}{darkcolor}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+%----------FONT OPTIONS----------
+\usepackage[default]{sourcesanspro}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure generated pdf is machine readable/ATS parsable
+\ifdefined\pdfgentounicode
+  \pdfgentounicode=1
+\fi
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\large#1} & \textbf{\small #2} \\
+      \textit{\large#3} & \textit{\small #4} \\
+      
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+{\Huge \scshape Shubham} \\ \vspace{6pt}
+
+\small 
++91 8901232040 \,|\, 
+\href{mailto:shubham6261.off@gmail.com}{shubham6261.off@gmail.com} \,|\, 
+Bengaluru, Karnataka, India \,|\, 
+\href{https://linkedin.com}{LinkedIn} \,|\, 
+\href{https://leetcode.com}{LeetCode}
+\end{center}
+
+\vspace{-2pt}
+
+%----------SUMMARY----------
+\section{SUMMARY}
+Senior Dotnet Backend Developer with 5 years of hands-on experience designing, developing, and modernizing robust backend applications, microservices, and distributed real-time data platforms using \textbf{C\#}, \textbf{.NET MVC}, and \textbf{ASP.NET Core}. Expert in building scalable RESTful APIs following \textbf{MVC, MVP, and MVVM} design patterns. Specialized in integrating messaging frameworks (\textbf{MQTT, AMQP, RabbitMQ, ActiveMQ, Kafka}) for real-time telemetry processing and optimizing high-volume data architectures across \textbf{SQL Server}, \textbf{MongoDB}, and \textbf{InfluxDB}. Proficient in cloud deployment with \textbf{Azure Cloud Services}, containerization with \textbf{Docker}, and CI/CD automation.
+
+%------WORK EXPERIENCE-------
+\section{WORK EXPERIENCE}
+    \resumeSubHeadingListStart
+        \resumeSubheading{\href{https://www.42gears.com/}{42Gears Mobility Systems Pvt Ltd}}{July 2021 -- Present}{Senior Dotnet Backend Developer}{Bengaluru, Karnataka, India}
+        \vspace{2pt}
+            \resumeItemListStart
+                \resumeItem{\normalsize{Architected and optimized high-performance backend infrastructure for enterprise device \& telemetry management, managing over \textbf{100,000+ active edge nodes and connected devices}.}}
+                \resumeItem{\normalsize{Designed, developed, and maintained robust backend applications and microservices using \textbf{C\#}, \textbf{.NET MVC}, and \textbf{ASP.NET Core}, enforcing clean code standards and scalable design patterns (\textbf{MVC, MVP, MVVM}).}}
+                \resumeItem{\normalsize{Engineered and consumed over \textbf{50+ secure RESTful APIs} for seamless integration with internal microservices, external IoT telemetry platforms, and third-party enterprise tools.}}
+                \resumeItem{\normalsize{Implemented real-time and asynchronous messaging communication pipelines using \textbf{MQTT, AMQP, RabbitMQ, ActiveMQ}, and \textbf{Apache Kafka} for low-latency telemetry data streaming and event-driven processing.}}
+                \resumeItem{\normalsize{Designed, tuned, and optimized complex database solutions across \textbf{SQL Server} (100+ tables, indexing, stored procedures), \textbf{MongoDB} (50+ collections), and \textbf{InfluxDB} for real-time time-series telemetry metrics.}}
+                \resumeItem{\normalsize{Containerized backend services using \textbf{Docker} and orchestrated deployments on \textbf{Azure Cloud Services}, leveraging \textbf{GitLab CI/CD} and \textbf{Azure DevOps} for automated testing and continuous integration.}}
+                \resumeItem{\normalsize{Implemented high-throughput \textbf{Redis caching} layer, reducing database CPU load by \textbf{60\%} and optimizing latency for high-frequency transactional and telemetry API queries.}}
+                \resumeItem{\normalsize{Designed a cross-platform Certificate Authority (\textbf{SureMDM CA}) utilizing BouncyCastle for Certificate-Based Authentication (CBA), integrated with Microsoft Entra ID for secure identity control across Android, iOS, and macOS.}}
+                \resumeItem{\normalsize{Led modernization initiatives for legacy monolith applications, refactoring codebases into decoupled microservices, resulting in a \textbf{40\% improvement} in system stability and responsiveness.}}
+                \resumeItem{\normalsize{Participated in rigorous code reviews, automated unit testing, logging/monitoring using \textbf{Grafana and Loki}, and troubleshooting operational incidents to guarantee 99.9\% uptime.}}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{\normalsize{Programming Languages \& Frameworks:}}{ 
+     \normalsize{C\#, .NET Core, .NET MVC, ASP.NET, Python, JavaScript, TypeScript, SQL}} \\
+     \textbf{\normalsize{Backend Architecture \& Patterns:}}{ 
+     \normalsize{RESTful APIs, Microservices, MVC, MVP, MVVM, Event-Driven Systems, Distributed Architecture}} \\
+     \textbf{\normalsize{Messaging \& Telemetry Protocols:}}{ 
+     \normalsize{MQTT, AMQP, RabbitMQ, ActiveMQ, Apache Kafka, IoT Telemetry Processing}} \\
+     \textbf{\normalsize{Databases \& Storage:}}{ 
+     \normalsize{Relational (SQL Server), NoSQL (MongoDB), Time-Series (InfluxDB), Caching (Redis)}} \\
+     \textbf{\normalsize{Cloud, DevOps \& Tools:}}{ 
+     \normalsize{Azure Cloud Services, Docker, Git, GitLab CI/CD, Azure DevOps, Jira, Grafana, Loki}}
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Vellore Institute of Technology (VIT)}{July 2017 -- June 2021}
+      {Bachelor of Technology -- Computer Science [CGPA: \textbf{8.75}]}{Tamil Nadu, India}
+    \resumeSubheading
+      {RED Sr Sec School}{May 2015 -- May 2017}
+      {Intermediate Education -- Science [Percentage: \textbf{85.60\%}]}{Haryana, India}
+  \resumeSubHeadingListEnd
+
+\end{document}
